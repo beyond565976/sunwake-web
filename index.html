@@ -16,10 +16,10 @@
     #splash.hide{opacity:0;pointer-events:none}
     @keyframes orbit{to{transform:rotate(360deg)}}
   </style>
-  <script type="module" crossorigin src="/sunwake-web/assets/index-DVirdLSl.js"></script>
-  <link rel="modulepreload" crossorigin href="/sunwake-web/assets/three-core-cJ8-G__o.js">
-  <link rel="modulepreload" crossorigin href="/sunwake-web/assets/three-webgl-B8o9P-Vm.js">
-  <link rel="stylesheet" crossorigin href="/sunwake-web/assets/index-BodLJkZt.css">
+  <script type="module" crossorigin src="/sunwake-web/assets/index-CcIHmeUn.js"></script>
+  <link rel="modulepreload" crossorigin href="/sunwake-web/assets/three-core-Bz_urCIH.js">
+  <link rel="modulepreload" crossorigin href="/sunwake-web/assets/three-webgl-BCxt_tal.js">
+  <link rel="stylesheet" crossorigin href="/sunwake-web/assets/index-CQhi4ZXc.css">
 </head>
 <body data-state="title">
   <div id="splash" role="status"><i></i><span>正在唤醒朱雀</span></div>
@@ -33,13 +33,17 @@
     <div id="start" class="action">
       <div id="destination"></div>
       <button id="launch" class="mainButton">启程</button>
-      <div class="hint"><span class="keys">移动鼠标 · 方向键 / WASD</span><span class="touch">单指拖动</span><em>·</em>穿环乘风</div>
+      <div class="hint"><span class="keys">移动鼠标 · 方向键 / WASD</span><span class="touch">单指拖动</span><em>·</em>掠火穿环</div>
     </div>
     <div id="hud">
       <div class="count">
         <span id="caught">00</span><small id="goal"></small>
       </div>
       <div id="score">000000</div>
+      <div id="meters">
+        <div id="feathers">命羽<i></i><i></i><i></i></div>
+        <div id="fire">真火<i></i><i></i><i></i></div>
+      </div>
       <div class="route"><span id="chapter">壹 · 霞海</span><div><i id="distance"></i></div></div>
       <div id="praise" aria-live="polite"></div>
       <div id="lesson"></div>
